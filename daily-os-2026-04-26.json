@@ -1,0 +1,3352 @@
+{
+  "days": {
+    "2026-04-13": {
+      "dayType": "custom",
+      "blocks": [
+        {
+          "s": 0,
+          "e": 510,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 510,
+          "e": 570,
+          "label": "Shower, prep",
+          "cat": "personal",
+          "energy": 3,
+          "note": "Bathroom, prep for day start",
+          "status": "planned"
+        },
+        {
+          "s": 570,
+          "e": 600,
+          "label": "Breakfast",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 630,
+          "e": 720,
+          "label": "Netflix",
+          "cat": "fun",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 720,
+          "e": 930,
+          "label": "Personal project",
+          "cat": "personal",
+          "energy": 3,
+          "note": "Daily schedule optimization ",
+          "status": "planned"
+        },
+        {
+          "s": 930,
+          "e": 1050,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 3,
+          "note": "Light chores only as right hand is injured",
+          "status": "planned"
+        },
+        {
+          "s": 1050,
+          "e": 1110,
+          "label": "Walk",
+          "cat": "health",
+          "energy": 3,
+          "note": "Gillman area ",
+          "status": "planned"
+        },
+        {
+          "s": 1110,
+          "e": 1155,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 3,
+          "note": "Prep dinner",
+          "status": "planned"
+        },
+        {
+          "s": 1155,
+          "e": 1170,
+          "label": "Prep",
+          "cat": "personal",
+          "energy": 3,
+          "note": "Shower",
+          "status": "planned"
+        },
+        {
+          "s": 1170,
+          "e": 1200,
+          "label": "Wound dressing",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1200,
+          "e": 1230,
+          "label": "Dinner",
+          "cat": "personal",
+          "energy": 3,
+          "note": "Dinner with wife",
+          "status": "planned"
+        },
+        {
+          "s": 1230,
+          "e": 1320,
+          "label": "Fun",
+          "cat": "fun",
+          "energy": 3,
+          "note": "Netflix",
+          "status": "planned"
+        },
+        {
+          "s": 1320,
+          "e": 1350,
+          "label": "Wind down",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1350,
+          "e": 1440,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        }
+      ],
+      "checklist": {
+        "lunch": true,
+        "steps": true,
+        "fun": true,
+        "phone": true,
+        "sleep": true
+      },
+      "notes": "",
+      "customLabel": "Leave"
+    },
+    "2026-04-12": {
+      "dayType": "custom",
+      "blocks": [],
+      "checklist": {},
+      "notes": "",
+      "customLabel": ""
+    },
+    "2026-04-14": {
+      "dayType": "custom",
+      "blocks": [
+        {
+          "s": 0,
+          "e": 450,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 3,
+          "note": "First day resuming to consistent wake up timings. Target to 7am wake up time due to me being on Medical Leave today. Overslept by about 20mins but it’s ok, I’ll get used to it.",
+          "status": "planned"
+        },
+        {
+          "s": 450,
+          "e": 480,
+          "label": "Prep",
+          "cat": "personal",
+          "energy": 3,
+          "note": "Bathroom, pack bed",
+          "status": "planned"
+        },
+        {
+          "s": 480,
+          "e": 510,
+          "label": "Work",
+          "cat": "work",
+          "energy": 3,
+          "note": "Priority work #1",
+          "status": "planned"
+        },
+        {
+          "s": 510,
+          "e": 540,
+          "label": "Breakfast",
+          "cat": "personal",
+          "energy": 3,
+          "note": "Prep and eat breakfast",
+          "status": "planned"
+        },
+        {
+          "s": 540,
+          "e": 570,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 3,
+          "note": "Clean up, Laundry, Altar",
+          "status": "planned"
+        },
+        {
+          "s": 570,
+          "e": 600,
+          "label": "Personal project work",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 600,
+          "e": 720,
+          "label": "Work",
+          "cat": "work",
+          "energy": 3,
+          "note": "Clear priority work while on MC",
+          "status": "planned"
+        },
+        {
+          "s": 720,
+          "e": 780,
+          "label": "Lunch",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 780,
+          "e": 900,
+          "label": "Personal project",
+          "cat": "personal",
+          "energy": 3,
+          "note": "Daily os",
+          "status": "planned"
+        },
+        {
+          "s": 900,
+          "e": 960,
+          "label": "Personal project",
+          "cat": "personal",
+          "energy": 3,
+          "note": "Fitness",
+          "status": "planned"
+        },
+        {
+          "s": 960,
+          "e": 1020,
+          "label": "Walk",
+          "cat": "health",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1020,
+          "e": 1080,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 3,
+          "note": "Dinner",
+          "status": "planned"
+        },
+        {
+          "s": 1080,
+          "e": 1170,
+          "label": "Personal project",
+          "cat": "personal",
+          "energy": 3,
+          "note": "Fitness",
+          "status": "planned"
+        },
+        {
+          "s": 1170,
+          "e": 1215,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1215,
+          "e": 1230,
+          "label": "Shower",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1230,
+          "e": 1245,
+          "label": "Wound dressing",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1245,
+          "e": 1320,
+          "label": "Netflix / TV",
+          "cat": "fun",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1320,
+          "e": 1350,
+          "label": "Wind down",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1350,
+          "e": 1440,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        }
+      ],
+      "checklist": {
+        "bkfast": true,
+        "lunch": true,
+        "dinner": false,
+        "fun": true,
+        "steps": true,
+        "sleep": true
+      },
+      "notes": "",
+      "customLabel": "Leave"
+    },
+    "2026-04-21": {
+      "dayType": "nw_wio",
+      "blocks": [
+        {
+          "s": 0,
+          "e": 375,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 375,
+          "e": 420,
+          "label": "Prep",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 420,
+          "e": 450,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 450,
+          "e": 465,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 465,
+          "e": 480,
+          "label": "Meditation",
+          "cat": "health",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 480,
+          "e": 750,
+          "label": "Work",
+          "cat": "work",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 750,
+          "e": 780,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 780,
+          "e": 1080,
+          "label": "Work",
+          "cat": "work",
+          "energy": null,
+          "note": "",
+          "status": "skipped",
+          "src": "tpl"
+        },
+        {
+          "s": 795,
+          "e": 810,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 2,
+          "note": "Grab, to pamper myself",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 810,
+          "e": 840,
+          "label": "Rest",
+          "cat": "rest",
+          "energy": 2,
+          "note": "",
+          "status": "unplanned"
+        },
+        {
+          "s": 840,
+          "e": 900,
+          "label": "Nap",
+          "cat": "rest",
+          "energy": 3,
+          "note": "Second, a nap of 20-40 minutes. Not “rest” on the sofa with your phone. An actual lie-down in a dark room, alarm set, proper reset. Your morning energy has been 1 for two days, and you logged anxiety yesterday bad enough to change transport. Your nervous system needs a genuine break, not a productive one. A nap is the single highest-leverage thing you can do at energy 1 on a weekday afternoon.",
+          "status": "unplanned"
+        },
+        {
+          "s": 900,
+          "e": 1020,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 2,
+          "note": "",
+          "status": "unplanned"
+        },
+        {
+          "s": 1020,
+          "e": 1050,
+          "label": "Walk",
+          "cat": "health",
+          "energy": 2,
+          "note": "Third, a gentle walk outdoors, 30-45 minutes. After the nap. Not for steps, not for fitness, not tracked. Just walking, ideally somewhere green. Gillman Barracks, Labrador, wherever’s near. Phone on do-not-disturb. This is regulation work, not exercise.",
+          "status": "unplanned"
+        },
+        {
+          "s": 1050,
+          "e": 1140,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 2,
+          "note": "",
+          "status": "unplanned"
+        },
+        {
+          "s": 1140,
+          "e": 1170,
+          "label": "Shower",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "unplanned",
+          "src": "tpl"
+        },
+        {
+          "s": 1170,
+          "e": 1200,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1200,
+          "e": 1230,
+          "label": "Rest",
+          "cat": "rest",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1230,
+          "e": 1260,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 2,
+          "note": "",
+          "status": "unplanned"
+        },
+        {
+          "s": 1260,
+          "e": 1305,
+          "label": "Netflix / TV",
+          "cat": "fun",
+          "energy": 2,
+          "note": "YouTube live show - Supernatural Confessions",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1305,
+          "e": 1350,
+          "label": "Wind down",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1350,
+          "e": 1440,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        }
+      ],
+      "checklist": {
+        "meditate": true,
+        "bkfast": true,
+        "steps": true,
+        "sleep": true
+      },
+      "notes": "Today was a day for myself. I took time to recover and I hope it was enough for me to regain my energy.",
+      "customLabel": "",
+      "morningEnergy": 1
+    },
+    "2026-04-15": {
+      "dayType": "w_wfh",
+      "blocks": [
+        {
+          "s": 360,
+          "e": 375,
+          "label": "Meditation",
+          "cat": "health",
+          "energy": 4,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 375,
+          "e": 420,
+          "label": "Workout",
+          "cat": "health",
+          "energy": 4,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 420,
+          "e": 480,
+          "label": "Prep",
+          "cat": "personal",
+          "energy": 4,
+          "note": "Post-workout nutrition, breakfast prep, light chores, bathroom, shower",
+          "status": "planned"
+        },
+        {
+          "s": 480,
+          "e": 495,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 4,
+          "note": "4 soft boiled eggs, 2 slices of bread",
+          "status": "planned"
+        },
+        {
+          "s": 495,
+          "e": 600,
+          "label": "Work",
+          "cat": "work",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 600,
+          "e": 1200,
+          "label": "Hospital",
+          "cat": "personal",
+          "energy": 3,
+          "note": "Mum warded after being unconscious",
+          "status": "planned"
+        },
+        {
+          "s": 1200,
+          "e": 1260,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 2,
+          "note": "Hospital to home",
+          "status": "planned"
+        },
+        {
+          "s": 1260,
+          "e": 1290,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 2,
+          "note": "Dishes, laundry",
+          "status": "planned"
+        },
+        {
+          "s": 1290,
+          "e": 1305,
+          "label": "Shower",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1305,
+          "e": 1320,
+          "label": "Rest",
+          "cat": "rest",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1320,
+          "e": 1350,
+          "label": "Wind down",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1350,
+          "e": 1440,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        }
+      ],
+      "checklist": {
+        "meditate": true,
+        "bkfast": true,
+        "sleep": true,
+        "steps": true,
+        "phone": true
+      },
+      "notes": "Day of surprise spent at the hospital.\nIt was a good start - solo workout after so long.\nAt the end of the day, the main thing on my mind is how do I make a difference to the situation. I can’t control everything, and I’m at ease with that. I’ll just do my best.",
+      "customLabel": ""
+    },
+    "2026-04-16": {
+      "dayType": "custom",
+      "blocks": [
+        {
+          "s": 0,
+          "e": 420,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 420,
+          "e": 435,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 435,
+          "e": 450,
+          "label": "Meditation",
+          "cat": "health",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 450,
+          "e": 465,
+          "label": "Meal prep",
+          "cat": "chores",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 465,
+          "e": 480,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 480,
+          "e": 600,
+          "label": "Priority work",
+          "cat": "work",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 600,
+          "e": 615,
+          "label": "Prep",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 630,
+          "e": 660,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 660,
+          "e": 720,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 3,
+          "note": "Early lunch with sis before hospital",
+          "status": "planned"
+        },
+        {
+          "s": 720,
+          "e": 1200,
+          "label": "Hospital",
+          "cat": "health",
+          "energy": 3,
+          "note": "Visit mum",
+          "status": "planned"
+        },
+        {
+          "s": 1200,
+          "e": 1260,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1260,
+          "e": 1290,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1290,
+          "e": 1305,
+          "label": "Shower",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1305,
+          "e": 1320,
+          "label": "Change dressing",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1320,
+          "e": 1380,
+          "label": "Wind down",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1380,
+          "e": 1440,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        }
+      ],
+      "checklist": {
+        "meditate": true,
+        "bkfast": true,
+        "dinner": true,
+        "steps": true,
+        "sleep": true
+      },
+      "notes": "",
+      "customLabel": "Leave"
+    },
+    "2026-04-17": {
+      "dayType": "custom",
+      "blocks": [
+        {
+          "s": 0,
+          "e": 420,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 420,
+          "e": 435,
+          "label": "Meditation",
+          "cat": "health",
+          "energy": null,
+          "note": "",
+          "status": "skipped"
+        },
+        {
+          "s": 420,
+          "e": 480,
+          "label": "Wife time",
+          "cat": "family",
+          "energy": 3,
+          "note": "Breakfast with wife",
+          "status": "planned"
+        },
+        {
+          "s": 435,
+          "e": 480,
+          "label": "Workout",
+          "cat": "health",
+          "energy": null,
+          "note": "",
+          "status": "skipped"
+        },
+        {
+          "s": 480,
+          "e": 495,
+          "label": "Meal prep",
+          "cat": "chores",
+          "energy": null,
+          "note": "",
+          "status": "skipped"
+        },
+        {
+          "s": 480,
+          "e": 510,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 510,
+          "e": 555,
+          "label": "Prep",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 510,
+          "e": 540,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": null,
+          "note": "",
+          "status": "skipped"
+        },
+        {
+          "s": 540,
+          "e": 555,
+          "label": "Rest",
+          "cat": "rest",
+          "energy": null,
+          "note": "",
+          "status": "skipped"
+        },
+        {
+          "s": 555,
+          "e": 585,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 585,
+          "e": 675,
+          "label": "Parents time",
+          "cat": "family",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 675,
+          "e": 705,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 705,
+          "e": 750,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 750,
+          "e": 1200,
+          "label": "Hospital",
+          "cat": "personal",
+          "energy": 3,
+          "note": "Visit mum",
+          "status": "planned"
+        },
+        {
+          "s": 1200,
+          "e": 1260,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1260,
+          "e": 1290,
+          "label": "Rest",
+          "cat": "rest",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1290,
+          "e": 1305,
+          "label": "Shower",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1305,
+          "e": 1320,
+          "label": "Dressing",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1320,
+          "e": 1350,
+          "label": "Wind down",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1350,
+          "e": 1440,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        }
+      ],
+      "checklist": {
+        "meditate": false,
+        "bkfast": false,
+        "steps": true,
+        "sleep": true
+      },
+      "notes": "",
+      "customLabel": "Leave"
+    },
+    "2026-04-18": {
+      "dayType": "saturday",
+      "blocks": [
+        {
+          "s": 420,
+          "e": 435,
+          "label": "Meditation",
+          "cat": "health",
+          "energy": null,
+          "note": "",
+          "status": "skipped"
+        },
+        {
+          "s": 435,
+          "e": 480,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": null,
+          "note": "",
+          "status": "skipped"
+        },
+        {
+          "s": 480,
+          "e": 510,
+          "label": "Prep",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 510,
+          "e": 540,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 540,
+          "e": 600,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 600,
+          "e": 660,
+          "label": "Couples workout",
+          "cat": "health",
+          "energy": 4,
+          "note": "Hiking, skipped weights to protect hand and back",
+          "status": "planned"
+        },
+        {
+          "s": 660,
+          "e": 840,
+          "label": "Rest",
+          "cat": "rest",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 720,
+          "e": 780,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": null,
+          "note": "",
+          "status": "skipped"
+        },
+        {
+          "s": 840,
+          "e": 900,
+          "label": "Prep",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 900,
+          "e": 990,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 990,
+          "e": 1050,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1050,
+          "e": 1200,
+          "label": "Hospital",
+          "cat": "fun",
+          "energy": 2,
+          "note": "Visit mum",
+          "status": "planned"
+        },
+        {
+          "s": 1080,
+          "e": 1140,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": null,
+          "note": "",
+          "status": "skipped"
+        },
+        {
+          "s": 1200,
+          "e": 1305,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1260,
+          "e": 1290,
+          "label": "Reading",
+          "cat": "fun",
+          "energy": null,
+          "note": "",
+          "status": "skipped"
+        },
+        {
+          "s": 1305,
+          "e": 1320,
+          "label": "Shower",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1320,
+          "e": 1380,
+          "label": "Wind down",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1380,
+          "e": 1440,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        }
+      ],
+      "checklist": {
+        "lunch": false,
+        "steps": true,
+        "sleep": true
+      },
+      "notes": "",
+      "customLabel": ""
+    },
+    "2026-04-19": {
+      "dayType": "sunday",
+      "blocks": [
+        {
+          "s": 0,
+          "e": 465,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 4,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 465,
+          "e": 495,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 4,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 495,
+          "e": 510,
+          "label": "Meditation",
+          "cat": "health",
+          "energy": 4,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 510,
+          "e": 540,
+          "label": "Prep",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 540,
+          "e": 570,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 570,
+          "e": 600,
+          "label": "Errands",
+          "cat": "chores",
+          "energy": 3,
+          "note": "Chiro",
+          "status": "planned"
+        },
+        {
+          "s": 630,
+          "e": 660,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 660,
+          "e": 705,
+          "label": "Haircut",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 705,
+          "e": 735,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 735,
+          "e": 780,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": null,
+          "note": "",
+          "status": "skipped"
+        },
+        {
+          "s": 735,
+          "e": 1005,
+          "label": "Hospital",
+          "cat": "personal",
+          "energy": 2,
+          "note": "Visit mum",
+          "status": "planned"
+        },
+        {
+          "s": 780,
+          "e": 1020,
+          "label": "Parents time",
+          "cat": "family",
+          "energy": null,
+          "note": "",
+          "status": "skipped"
+        },
+        {
+          "s": 1005,
+          "e": 1065,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1065,
+          "e": 1110,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1080,
+          "e": 1200,
+          "label": "Parents time",
+          "cat": "family",
+          "energy": null,
+          "note": "",
+          "status": "skipped"
+        },
+        {
+          "s": 1110,
+          "e": 1140,
+          "label": "Netflix / TV",
+          "cat": "fun",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1140,
+          "e": 1260,
+          "label": "Personal project",
+          "cat": "personal",
+          "energy": 3,
+          "note": "Daily OS",
+          "status": "unplanned"
+        },
+        {
+          "s": 1260,
+          "e": 1275,
+          "label": "Reading",
+          "cat": "fun",
+          "energy": null,
+          "note": "",
+          "status": "skipped"
+        },
+        {
+          "s": 1260,
+          "e": 1290,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 2,
+          "note": "",
+          "status": "unplanned"
+        },
+        {
+          "s": 1290,
+          "e": 1320,
+          "label": "Prep",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1320,
+          "e": 1350,
+          "label": "Wind down",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1320,
+          "e": 1440,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        }
+      ],
+      "checklist": {
+        "meditate": true,
+        "steps": true,
+        "phone": false,
+        "sleep": true,
+        "fun": true
+      },
+      "notes": "",
+      "customLabel": "",
+      "morningEnergy": 4
+    },
+    "2026-04-22": {
+      "dayType": "nw_wio",
+      "blocks": [
+        {
+          "s": 0,
+          "e": 375,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 375,
+          "e": 420,
+          "label": "Prep",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 420,
+          "e": 450,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 450,
+          "e": 465,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 465,
+          "e": 480,
+          "label": "Meditation",
+          "cat": "health",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 480,
+          "e": 765,
+          "label": "Work",
+          "cat": "work",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 720,
+          "e": 780,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": null,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 765,
+          "e": 795,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 780,
+          "e": 1080,
+          "label": "Work",
+          "cat": "work",
+          "energy": null,
+          "note": "",
+          "status": "skipped",
+          "src": "tpl"
+        },
+        {
+          "s": 795,
+          "e": 825,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 825,
+          "e": 900,
+          "label": "Parents time",
+          "cat": "family",
+          "energy": 3,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 900,
+          "e": 915,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 3,
+          "note": "",
+          "status": "unplanned"
+        },
+        {
+          "s": 915,
+          "e": 1005,
+          "label": "Errands",
+          "cat": "chores",
+          "energy": 2,
+          "note": "Bank visit, get new glasses for mum",
+          "status": "unplanned"
+        },
+        {
+          "s": 1005,
+          "e": 1020,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 2,
+          "note": "",
+          "status": "unplanned"
+        },
+        {
+          "s": 1020,
+          "e": 1080,
+          "label": "Personal project",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "unplanned"
+        },
+        {
+          "s": 1080,
+          "e": 1140,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1140,
+          "e": 1155,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1155,
+          "e": 1275,
+          "label": "Personal project",
+          "cat": "personal",
+          "energy": 3,
+          "note": "Daily OS",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1275,
+          "e": 1305,
+          "label": "Rest",
+          "cat": "rest",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1305,
+          "e": 1350,
+          "label": "Wind down",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1350,
+          "e": 1440,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        }
+      ],
+      "checklist": {
+        "meditate": true,
+        "dinner": true,
+        "steps": true,
+        "fun": true
+      },
+      "notes": "Pretty ok day. Partly due to the half day leave. Spent just an hour with mum and went on to run an errand for her. I really hope she feels better soon.",
+      "customLabel": "",
+      "morningEnergy": 2
+    },
+    "2026-04-20": {
+      "dayType": "nw_wio",
+      "blocks": [
+        {
+          "s": 0,
+          "e": 360,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 360,
+          "e": 375,
+          "label": "Meditation",
+          "cat": "health",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 375,
+          "e": 420,
+          "label": "Prep",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 420,
+          "e": 480,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 480,
+          "e": 720,
+          "label": "Work",
+          "cat": "work",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 720,
+          "e": 780,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": null,
+          "note": "",
+          "status": "skipped",
+          "src": "tpl"
+        },
+        {
+          "s": 720,
+          "e": 750,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 3,
+          "note": "Work to hospital",
+          "status": "unplanned"
+        },
+        {
+          "s": 750,
+          "e": 1200,
+          "label": "Parents time",
+          "cat": "family",
+          "energy": 2,
+          "note": "Hospital and discharge",
+          "status": "unplanned"
+        },
+        {
+          "s": 780,
+          "e": 1080,
+          "label": "Work",
+          "cat": "work",
+          "energy": null,
+          "note": "",
+          "status": "skipped",
+          "src": "tpl"
+        },
+        {
+          "s": 1125,
+          "e": 1170,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": null,
+          "note": "",
+          "status": "skipped",
+          "src": "tpl"
+        },
+        {
+          "s": 1200,
+          "e": 1260,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 1,
+          "note": "Had anxious feelings during car ride. Switched to public transport for the rest of the journey home.",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1215,
+          "e": 1260,
+          "label": "Rest",
+          "cat": "rest",
+          "energy": null,
+          "note": "",
+          "status": "skipped",
+          "src": "tpl"
+        },
+        {
+          "s": 1260,
+          "e": 1275,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1275,
+          "e": 1320,
+          "label": "Netflix / TV",
+          "cat": "fun",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1320,
+          "e": 1335,
+          "label": "Shower",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "unplanned"
+        },
+        {
+          "s": 1335,
+          "e": 1350,
+          "label": "Wind down",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1350,
+          "e": 1440,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        }
+      ],
+      "checklist": {
+        "meditate": true,
+        "bkfast": true,
+        "lunch": true,
+        "steps": true,
+        "sleep": true
+      },
+      "notes": "The past 5-6 days have been really tiring. Mum’s stay at the hospital has taken a toll on me, but at least she seems to be feeling better compared to last round during CNY. The anxious feelings crept up but I will let it go. I’m safe. I’m protected. I’m calm.",
+      "customLabel": "",
+      "morningEnergy": 1
+    },
+    "2026-04-23": {
+      "dayType": "nw_wio",
+      "blocks": [
+        {
+          "s": 0,
+          "e": 405,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 360,
+          "e": 375,
+          "label": "Meditation",
+          "cat": "health",
+          "energy": null,
+          "note": "",
+          "status": "skipped",
+          "src": "tpl"
+        },
+        {
+          "s": 405,
+          "e": 435,
+          "label": "Prep",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 435,
+          "e": 495,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 3,
+          "note": "Breakfast with wife at market",
+          "status": "unplanned"
+        },
+        {
+          "s": 495,
+          "e": 510,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 510,
+          "e": 750,
+          "label": "Work",
+          "cat": "work",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 750,
+          "e": 780,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 780,
+          "e": 1050,
+          "label": "Work",
+          "cat": "work",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1050,
+          "e": 1080,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1080,
+          "e": 1140,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1140,
+          "e": 1185,
+          "label": "Rest",
+          "cat": "rest",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1185,
+          "e": 1200,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1200,
+          "e": 1260,
+          "label": "Rest",
+          "cat": "rest",
+          "energy": 2,
+          "note": "YouTube",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1260,
+          "e": 1290,
+          "label": "Shower",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1290,
+          "e": 1320,
+          "label": "Wind down",
+          "cat": "personal",
+          "energy": 1,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1320,
+          "e": 1440,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 1,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        }
+      ],
+      "checklist": {
+        "lunch": true,
+        "steps": true,
+        "phone": true,
+        "sleep": true
+      },
+      "notes": "Hot hot day. I woke up feeling ok but felt really drained by noon. Not sure if it’s because of the heat or just regaining stamina from the energy sapping past weeks. Tomorrow will be better.",
+      "customLabel": "",
+      "morningEnergy": 3
+    },
+    "2026-04-24": {
+      "dayType": "nw_wio",
+      "blocks": [
+        {
+          "s": 0,
+          "e": 375,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 375,
+          "e": 420,
+          "label": "Prep",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 420,
+          "e": 450,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 450,
+          "e": 465,
+          "label": "Meditation",
+          "cat": "health",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 465,
+          "e": 480,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 480,
+          "e": 720,
+          "label": "Work",
+          "cat": "work",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 720,
+          "e": 750,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 750,
+          "e": 780,
+          "label": "Rest",
+          "cat": "rest",
+          "energy": 2,
+          "note": "",
+          "status": "unplanned"
+        },
+        {
+          "s": 810,
+          "e": 825,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 825,
+          "e": 930,
+          "label": "Work",
+          "cat": "work",
+          "energy": 2,
+          "note": "Incredible Friday - end at 3pm",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 930,
+          "e": 1020,
+          "label": "Rest",
+          "cat": "rest",
+          "energy": 2,
+          "note": "",
+          "status": "unplanned"
+        },
+        {
+          "s": 1020,
+          "e": 1080,
+          "label": "Personal project",
+          "cat": "personal",
+          "energy": null,
+          "note": "",
+          "status": "unplanned"
+        },
+        {
+          "s": 1080,
+          "e": 1110,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1110,
+          "e": 1200,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1200,
+          "e": 1260,
+          "label": "Rest",
+          "cat": "rest",
+          "energy": 2,
+          "note": "",
+          "status": "skipped",
+          "src": "tpl"
+        },
+        {
+          "s": 1200,
+          "e": 1260,
+          "label": "Work",
+          "cat": "work",
+          "energy": 2,
+          "note": "",
+          "status": "unplanned"
+        },
+        {
+          "s": 1260,
+          "e": 1305,
+          "label": "Rest",
+          "cat": "rest",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1305,
+          "e": 1350,
+          "label": "Wind down",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1350,
+          "e": 1440,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        }
+      ],
+      "checklist": {
+        "meditate": true,
+        "sleep": true
+      },
+      "notes": "I know I’m still recovering from the past two weeks as I still feel quite drained. I’ll focus on self-care the next few days.",
+      "customLabel": "",
+      "morningEnergy": 3
+    },
+    "2026-04-25": {
+      "dayType": "saturday",
+      "blocks": [
+        {
+          "s": 0,
+          "e": 450,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 450,
+          "e": 495,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 480,
+          "e": 510,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": null,
+          "note": "",
+          "status": "skipped",
+          "src": "tpl"
+        },
+        {
+          "s": 495,
+          "e": 510,
+          "label": "Meditation",
+          "cat": "health",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 510,
+          "e": 540,
+          "label": "Prep",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 540,
+          "e": 600,
+          "label": "Couples workout",
+          "cat": "health",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 600,
+          "e": 690,
+          "label": "Wife time",
+          "cat": "family",
+          "energy": 3,
+          "note": "Short walk, breakfast",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 690,
+          "e": 705,
+          "label": "Prep",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "unplanned"
+        },
+        {
+          "s": 705,
+          "e": 735,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 3,
+          "note": "Home to Parents",
+          "status": "unplanned"
+        },
+        {
+          "s": 720,
+          "e": 780,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": null,
+          "note": "",
+          "status": "skipped",
+          "src": "tpl"
+        },
+        {
+          "s": 735,
+          "e": 1020,
+          "label": "Parents time",
+          "cat": "family",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 780,
+          "e": 840,
+          "label": "Rest",
+          "cat": "rest",
+          "energy": null,
+          "note": "",
+          "status": "skipped",
+          "src": "tpl"
+        },
+        {
+          "s": 1020,
+          "e": 1050,
+          "label": "Commute",
+          "cat": "commute",
+          "energy": 2,
+          "note": "",
+          "status": "unplanned"
+        },
+        {
+          "s": 1050,
+          "e": 1080,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1080,
+          "e": 1215,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1140,
+          "e": 1260,
+          "label": "",
+          "cat": "fun",
+          "energy": null,
+          "note": "",
+          "status": "skipped",
+          "src": "tpl"
+        },
+        {
+          "s": 1215,
+          "e": 1245,
+          "label": "Wife time",
+          "cat": "family",
+          "energy": 2,
+          "note": "",
+          "status": "unplanned"
+        },
+        {
+          "s": 1245,
+          "e": 1305,
+          "label": "Walk",
+          "cat": "health",
+          "energy": 2,
+          "note": "Walk with wife around the neighborhood",
+          "status": "unplanned"
+        },
+        {
+          "s": 1260,
+          "e": 1290,
+          "label": "Reading",
+          "cat": "fun",
+          "energy": null,
+          "note": "",
+          "status": "skipped",
+          "src": "tpl"
+        },
+        {
+          "s": 1305,
+          "e": 1320,
+          "label": "Shower",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned"
+        },
+        {
+          "s": 1320,
+          "e": 1350,
+          "label": "Wife time",
+          "cat": "family",
+          "energy": 2,
+          "note": "YouTube",
+          "status": "unplanned"
+        },
+        {
+          "s": 1350,
+          "e": 1365,
+          "label": "Wind down",
+          "cat": "personal",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1365,
+          "e": 1440,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 2,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        }
+      ],
+      "checklist": {
+        "meditate": true,
+        "steps": true,
+        "sleep": true
+      },
+      "notes": "Mum’s condition is very unstable. And it’s one thing after another. Let’s hope this ends sometime soon. But more importantly, I must remind myself that there’s only so much I can do.",
+      "customLabel": "",
+      "morningEnergy": 3
+    },
+    "2026-04-26": {
+      "dayType": "sunday",
+      "blocks": [
+        {
+          "s": 0,
+          "e": 465,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 420,
+          "e": 450,
+          "label": "Meditation",
+          "cat": "health",
+          "energy": null,
+          "note": "",
+          "status": "skipped",
+          "src": "tpl"
+        },
+        {
+          "s": 465,
+          "e": 540,
+          "label": "Chores",
+          "cat": "chores",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 540,
+          "e": 570,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": 3,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 540,
+          "e": 720,
+          "label": "Errands",
+          "cat": "chores",
+          "energy": null,
+          "note": "",
+          "status": "skipped",
+          "src": "tpl"
+        },
+        {
+          "s": 570,
+          "e": 675,
+          "label": "Priority work",
+          "cat": "work",
+          "energy": 3,
+          "note": "",
+          "status": "unplanned"
+        },
+        {
+          "s": 720,
+          "e": 780,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": null,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 780,
+          "e": 1020,
+          "label": "Parents time",
+          "cat": "family",
+          "energy": null,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1020,
+          "e": 1080,
+          "label": "Meal",
+          "cat": "personal",
+          "energy": null,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1080,
+          "e": 1200,
+          "label": "Parents time",
+          "cat": "family",
+          "energy": null,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1200,
+          "e": 1230,
+          "label": "Prep",
+          "cat": "personal",
+          "energy": null,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1230,
+          "e": 1260,
+          "label": "Reading",
+          "cat": "fun",
+          "energy": null,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1260,
+          "e": 1275,
+          "label": "BP reading",
+          "cat": "health",
+          "energy": null,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1275,
+          "e": 1320,
+          "label": "Wind down",
+          "cat": "personal",
+          "energy": null,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        },
+        {
+          "s": 1320,
+          "e": 1440,
+          "label": "Sleep",
+          "cat": "sleep",
+          "energy": null,
+          "note": "",
+          "status": "planned",
+          "src": "tpl"
+        }
+      ],
+      "checklist": {
+        "bkfast": true
+      },
+      "notes": "",
+      "customLabel": "",
+      "morningEnergy": 4
+    }
+  },
+  "templates": {
+    "nw_wio": [
+      {
+        "s": 0,
+        "e": 360,
+        "label": "Sleep",
+        "cat": "sleep"
+      },
+      {
+        "s": 360,
+        "e": 375,
+        "label": "Meditation",
+        "cat": "health"
+      },
+      {
+        "s": 375,
+        "e": 420,
+        "label": "Prep",
+        "cat": "personal"
+      },
+      {
+        "s": 420,
+        "e": 465,
+        "label": "Commute",
+        "cat": "commute"
+      },
+      {
+        "s": 465,
+        "e": 480,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 480,
+        "e": 720,
+        "label": "Work",
+        "cat": "work"
+      },
+      {
+        "s": 720,
+        "e": 780,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 780,
+        "e": 1080,
+        "label": "Work",
+        "cat": "work"
+      },
+      {
+        "s": 1080,
+        "e": 1125,
+        "label": "Commute",
+        "cat": "commute"
+      },
+      {
+        "s": 1125,
+        "e": 1170,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 1170,
+        "e": 1215,
+        "label": "Chores",
+        "cat": "chores"
+      },
+      {
+        "s": 1215,
+        "e": 1260,
+        "label": "Rest",
+        "cat": "rest"
+      },
+      {
+        "s": 1260,
+        "e": 1305,
+        "label": "",
+        "cat": "fun"
+      },
+      {
+        "s": 1305,
+        "e": 1350,
+        "label": "Wind down",
+        "cat": "personal"
+      },
+      {
+        "s": 1350,
+        "e": 1440,
+        "label": "Sleep",
+        "cat": "sleep"
+      }
+    ],
+    "nw_wfh": [
+      {
+        "s": 0,
+        "e": 360,
+        "label": "Sleep",
+        "cat": "sleep"
+      },
+      {
+        "s": 360,
+        "e": 375,
+        "label": "Meditation",
+        "cat": "health"
+      },
+      {
+        "s": 375,
+        "e": 420,
+        "label": "Chores",
+        "cat": "chores"
+      },
+      {
+        "s": 420,
+        "e": 450,
+        "label": "Prep",
+        "cat": "personal"
+      },
+      {
+        "s": 450,
+        "e": 480,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 480,
+        "e": 720,
+        "label": "Work",
+        "cat": "work"
+      },
+      {
+        "s": 720,
+        "e": 780,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 780,
+        "e": 1080,
+        "label": "Work",
+        "cat": "work"
+      },
+      {
+        "s": 1080,
+        "e": 1125,
+        "label": "Walk",
+        "cat": "health"
+      },
+      {
+        "s": 1125,
+        "e": 1170,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 1170,
+        "e": 1215,
+        "label": "Chores",
+        "cat": "chores"
+      },
+      {
+        "s": 1215,
+        "e": 1260,
+        "label": "Rest",
+        "cat": "rest"
+      },
+      {
+        "s": 1260,
+        "e": 1305,
+        "label": "",
+        "cat": "fun"
+      },
+      {
+        "s": 1305,
+        "e": 1350,
+        "label": "Wind down",
+        "cat": "personal"
+      },
+      {
+        "s": 1350,
+        "e": 1440,
+        "label": "Sleep",
+        "cat": "sleep"
+      }
+    ],
+    "w_wfh": [
+      {
+        "s": 0,
+        "e": 360,
+        "label": "Sleep",
+        "cat": "sleep"
+      },
+      {
+        "s": 360,
+        "e": 375,
+        "label": "Meditation",
+        "cat": "health"
+      },
+      {
+        "s": 375,
+        "e": 405,
+        "label": "Workout",
+        "cat": "health"
+      },
+      {
+        "s": 405,
+        "e": 450,
+        "label": "Prep",
+        "cat": "personal"
+      },
+      {
+        "s": 450,
+        "e": 480,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 480,
+        "e": 720,
+        "label": "Work",
+        "cat": "work"
+      },
+      {
+        "s": 720,
+        "e": 780,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 780,
+        "e": 1020,
+        "label": "Work",
+        "cat": "work"
+      },
+      {
+        "s": 1020,
+        "e": 1080,
+        "label": "Walk",
+        "cat": "health"
+      },
+      {
+        "s": 1080,
+        "e": 1125,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 1125,
+        "e": 1170,
+        "label": "Chores",
+        "cat": "chores"
+      },
+      {
+        "s": 1170,
+        "e": 1215,
+        "label": "Rest",
+        "cat": "rest"
+      },
+      {
+        "s": 1215,
+        "e": 1305,
+        "label": "",
+        "cat": "fun"
+      },
+      {
+        "s": 1305,
+        "e": 1350,
+        "label": "Wind down",
+        "cat": "personal"
+      },
+      {
+        "s": 1350,
+        "e": 1440,
+        "label": "Sleep",
+        "cat": "sleep"
+      }
+    ],
+    "mum_wio": [
+      {
+        "s": 0,
+        "e": 360,
+        "label": "Sleep",
+        "cat": "sleep"
+      },
+      {
+        "s": 360,
+        "e": 375,
+        "label": "Meditation",
+        "cat": "health"
+      },
+      {
+        "s": 375,
+        "e": 420,
+        "label": "Prep",
+        "cat": "personal"
+      },
+      {
+        "s": 420,
+        "e": 465,
+        "label": "Commute",
+        "cat": "commute"
+      },
+      {
+        "s": 465,
+        "e": 480,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 480,
+        "e": 720,
+        "label": "Work",
+        "cat": "work"
+      },
+      {
+        "s": 720,
+        "e": 780,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 780,
+        "e": 810,
+        "label": "Commute",
+        "cat": "commute"
+      },
+      {
+        "s": 810,
+        "e": 1050,
+        "label": "Work",
+        "cat": "work"
+      },
+      {
+        "s": 1050,
+        "e": 1080,
+        "label": "Meal prep",
+        "cat": "chores"
+      },
+      {
+        "s": 1080,
+        "e": 1140,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 1140,
+        "e": 1260,
+        "label": "Parents time",
+        "cat": "family"
+      },
+      {
+        "s": 1260,
+        "e": 1290,
+        "label": "Commute",
+        "cat": "commute"
+      },
+      {
+        "s": 1290,
+        "e": 1335,
+        "label": "Wind down",
+        "cat": "personal"
+      },
+      {
+        "s": 1335,
+        "e": 1440,
+        "label": "Sleep",
+        "cat": "sleep"
+      }
+    ],
+    "mum_wfh": [
+      {
+        "s": 0,
+        "e": 360,
+        "label": "Sleep",
+        "cat": "sleep"
+      },
+      {
+        "s": 360,
+        "e": 375,
+        "label": "Meditation",
+        "cat": "health"
+      },
+      {
+        "s": 375,
+        "e": 420,
+        "label": "Chores",
+        "cat": "chores"
+      },
+      {
+        "s": 420,
+        "e": 450,
+        "label": "Prep",
+        "cat": "personal"
+      },
+      {
+        "s": 450,
+        "e": 480,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 480,
+        "e": 720,
+        "label": "Work",
+        "cat": "work"
+      },
+      {
+        "s": 720,
+        "e": 780,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 780,
+        "e": 840,
+        "label": "Commute",
+        "cat": "commute"
+      },
+      {
+        "s": 840,
+        "e": 1020,
+        "label": "Work",
+        "cat": "work"
+      },
+      {
+        "s": 1020,
+        "e": 1050,
+        "label": "Meal prep",
+        "cat": "chores"
+      },
+      {
+        "s": 1050,
+        "e": 1110,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 1110,
+        "e": 1260,
+        "label": "Parents time",
+        "cat": "family"
+      },
+      {
+        "s": 1260,
+        "e": 1290,
+        "label": "Commute",
+        "cat": "commute"
+      },
+      {
+        "s": 1290,
+        "e": 1335,
+        "label": "Wind down",
+        "cat": "personal"
+      },
+      {
+        "s": 1335,
+        "e": 1440,
+        "label": "Sleep",
+        "cat": "sleep"
+      }
+    ],
+    "w_mum_wfh": [
+      {
+        "s": 0,
+        "e": 360,
+        "label": "Sleep",
+        "cat": "sleep"
+      },
+      {
+        "s": 360,
+        "e": 375,
+        "label": "Meditation",
+        "cat": "health"
+      },
+      {
+        "s": 375,
+        "e": 405,
+        "label": "Workout",
+        "cat": "health"
+      },
+      {
+        "s": 405,
+        "e": 450,
+        "label": "Prep",
+        "cat": "personal"
+      },
+      {
+        "s": 450,
+        "e": 480,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 480,
+        "e": 720,
+        "label": "Work",
+        "cat": "work"
+      },
+      {
+        "s": 720,
+        "e": 780,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 780,
+        "e": 840,
+        "label": "Commute",
+        "cat": "commute"
+      },
+      {
+        "s": 840,
+        "e": 1020,
+        "label": "Work",
+        "cat": "work"
+      },
+      {
+        "s": 1020,
+        "e": 1050,
+        "label": "Meal prep",
+        "cat": "chores"
+      },
+      {
+        "s": 1050,
+        "e": 1110,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 1110,
+        "e": 1260,
+        "label": "Parents time",
+        "cat": "family"
+      },
+      {
+        "s": 1260,
+        "e": 1290,
+        "label": "Commute",
+        "cat": "commute"
+      },
+      {
+        "s": 1290,
+        "e": 1335,
+        "label": "Wind down",
+        "cat": "personal"
+      },
+      {
+        "s": 1335,
+        "e": 1440,
+        "label": "Sleep",
+        "cat": "sleep"
+      }
+    ],
+    "saturday": [
+      {
+        "s": 0,
+        "e": 420,
+        "label": "Sleep",
+        "cat": "sleep"
+      },
+      {
+        "s": 420,
+        "e": 435,
+        "label": "Meditation",
+        "cat": "health"
+      },
+      {
+        "s": 435,
+        "e": 480,
+        "label": "Chores",
+        "cat": "chores"
+      },
+      {
+        "s": 480,
+        "e": 510,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 510,
+        "e": 540,
+        "label": "Prep",
+        "cat": "personal"
+      },
+      {
+        "s": 540,
+        "e": 600,
+        "label": "Couples workout",
+        "cat": "health"
+      },
+      {
+        "s": 600,
+        "e": 720,
+        "label": "",
+        "cat": "fun"
+      },
+      {
+        "s": 720,
+        "e": 780,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 780,
+        "e": 840,
+        "label": "Rest",
+        "cat": "rest"
+      },
+      {
+        "s": 840,
+        "e": 1020,
+        "label": "",
+        "cat": "personal"
+      },
+      {
+        "s": 1020,
+        "e": 1080,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 1080,
+        "e": 1140,
+        "label": "Chores",
+        "cat": "chores"
+      },
+      {
+        "s": 1140,
+        "e": 1260,
+        "label": "",
+        "cat": "fun"
+      },
+      {
+        "s": 1260,
+        "e": 1290,
+        "label": "Reading",
+        "cat": "fun"
+      },
+      {
+        "s": 1290,
+        "e": 1335,
+        "label": "Wind down",
+        "cat": "personal"
+      },
+      {
+        "s": 1335,
+        "e": 1440,
+        "label": "Sleep",
+        "cat": "sleep"
+      }
+    ],
+    "sunday": [
+      {
+        "s": 0,
+        "e": 420,
+        "label": "Sleep",
+        "cat": "sleep"
+      },
+      {
+        "s": 420,
+        "e": 450,
+        "label": "Meditation",
+        "cat": "health"
+      },
+      {
+        "s": 450,
+        "e": 495,
+        "label": "Chores",
+        "cat": "chores"
+      },
+      {
+        "s": 495,
+        "e": 540,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 540,
+        "e": 720,
+        "label": "Errands",
+        "cat": "chores"
+      },
+      {
+        "s": 720,
+        "e": 780,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 780,
+        "e": 1020,
+        "label": "Parents time",
+        "cat": "family"
+      },
+      {
+        "s": 1020,
+        "e": 1080,
+        "label": "Meal",
+        "cat": "personal"
+      },
+      {
+        "s": 1080,
+        "e": 1200,
+        "label": "Parents time",
+        "cat": "family"
+      },
+      {
+        "s": 1200,
+        "e": 1230,
+        "label": "Prep",
+        "cat": "personal"
+      },
+      {
+        "s": 1230,
+        "e": 1260,
+        "label": "Reading",
+        "cat": "fun"
+      },
+      {
+        "s": 1260,
+        "e": 1275,
+        "label": "BP reading",
+        "cat": "health"
+      },
+      {
+        "s": 1275,
+        "e": 1320,
+        "label": "Wind down",
+        "cat": "personal"
+      },
+      {
+        "s": 1320,
+        "e": 1440,
+        "label": "Sleep",
+        "cat": "sleep"
+      }
+    ],
+    "custom": []
+  },
+  "checklist": [
+    {
+      "id": "meditate",
+      "l": "Meditation"
+    },
+    {
+      "id": "bkfast",
+      "l": "Good breakfast"
+    },
+    {
+      "id": "lunch",
+      "l": "Good lunch"
+    },
+    {
+      "id": "dinner",
+      "l": "Good dinner"
+    },
+    {
+      "id": "steps",
+      "l": "8k steps"
+    },
+    {
+      "id": "fun",
+      "l": "Deliberate fun (not Netflix)"
+    },
+    {
+      "id": "phone",
+      "l": "Phone down by 10pm"
+    },
+    {
+      "id": "sleep",
+      "l": "In bed by 10:30pm"
+    }
+  ],
+  "customActivities": []
+}
